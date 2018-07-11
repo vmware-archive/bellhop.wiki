@@ -1,4 +1,4 @@
-**# Welcome to the VNF-Onboarding wiki!**
+**# Welcome to the Bellhop wiki!**
 
 One of the greatest barriers to adoption of NFV today is the ability to bring in the functionality of various Virtualized Network Functions (VNFs) in to the NFV architecture.  
 
@@ -9,16 +9,16 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
   2.  nodejs (4.8.7 – preferred) and npm (5.6.0 – preferred) are installed on the Ubuntu machine
 
 
-# VNF Onboarding Tool Installation Steps
+# Bellhop VNF Onboarding Tool Installation Steps
 
 
 ## A. Download latest code base
 1. On a Linux system make a directory
-         e.g. mkdir vnf_onboardding
+         e.g. mkdir bellhop
 2. Navigate to that directory
 3. Execute command ‘git init’
-4. Execute command "git clone https://github.com/vanlittle/VNF-Onboarding.git"
-5. Change directory to "VNF-Onboarding/" . Latest code should be available in "Gen\ 3"
+4. Execute command "git clone https://github.com/vmware/bellhop.git"
+5. Change directory to "bellhop/" . Latest code should be available in "Gen\ 3"
 6. Copy "Gen\ 3" contents to a directory where application will be deployed.
 
 ## B. Run “npm install” from “mwc-nfv-hackathon/wizard”
