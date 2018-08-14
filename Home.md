@@ -300,6 +300,8 @@ Details of NIC Type supported.
 | 1     | OpenStack     |  Heat             | Normal                                            |
 | 2     | OpenStack | Cloudify | Normal, Direct, Macvtap |
 | 3     | Openstack     | OSM / Tosca | VIRTIO, SR-IOV, E1000, PCI-PASSTHROUGH |
+| 4     |   VCloud Director   | OSM / Tosca |  E1000 |
+| 4     |   VCloud Director   | Cloudify |  Default |
 
 
 ### G. EPA Parameters Page
