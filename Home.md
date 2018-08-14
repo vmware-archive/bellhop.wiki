@@ -237,7 +237,7 @@ This page has six inputs. Inputs on these page are VNF parameters.
 This page has details regarding networks VNF will be utilising. 
 This page varies for each combination of VIM Type and Orchestrator. Details are given below.
 
-1. OpenStack + OSM
+1. (OpenStack / VCloud Director ) + OSM
 
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
