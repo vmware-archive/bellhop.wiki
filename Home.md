@@ -249,20 +249,7 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 6      |   Network Type            |  Selection  | Type could be EXTERNAL or INTERNAL |
 | 7      |  Ethernet Connectivity    |  Selection  | This could be ELAN or ELINE  |
 
-
-2.  OpenStack + Heat
-    
-| Sr No  | Input Name              | Input Type  |  Details                                |
-|------- |------------------------ |-------------|-----------------------------------------|
-| 1      | Additional Networks      |  Text       | No of additional networks this VNF will be using.  |
-| 2      | Network Interfaces       |  Text       | Name of the Additional Network                     |
-| 3      |  Create New             |    CheckBox | Checkbox indicates new network to be created in VIM. Leaving this unchecked means network exists in VIM  |
-| 4      | Subnet cidr |  Text  | Subnet cidr for the new network  |
-
-
-There would be those many network interfaces as there are additional networks. Against each network interface following inputs need to be provided.
-
-3 OpenStack + Tossca
+2. OpenStack + Tossca
 
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
@@ -270,17 +257,15 @@ There would be those many network interfaces as there are additional networks. A
 | 2      | Additional Networks      |  Text       | No of additional networks this VNF will be using.  |
 | 3      | Network Interfaces       |  Text       | Name of the Additional Network                     |
 
-There would be those many network interfaces as there are additional networks. Against each network interface following inputs need to be provided.
 
-
-D.2.
-
-| Sr No  | Input Name                | Input Type  | Details  |
-|--------|---------------------------|-------------|----------|
-| 1      | Network Interface Name    |  Text       | Name of the network interface   |
-| 2      |  Create New               |  Checkbox   | Checking this box means new network will be created in target  |
-| 3      |   Network Type            |  Selection  | Type could be EXTERNAL or INTERNAL |
-| 4      |  Ethernet Connectivity    |  Selection  | This could be ELAN or ELINE  |
+3.  OpenStack + ( Cloudify / Heat )
+    
+| Sr No  | Input Name              | Input Type  |  Details                                |
+|------- |------------------------ |-------------|-----------------------------------------|
+| 1      | Additional Networks      |  Text       | No of additional networks this VNF will be using.  |
+| 2      | Network Interfaces       |  Text       | Name of the Additional Network                     |
+| 3      |  Create New             |    CheckBox | Checkbox indicates new network to be created in VIM. Leaving this unchecked means network exists in VIM  |
+| 4      | Subnet cidr |  Text  | Subnet cidr for the new network  |
 
 
 ### E. VNF Configurations Page
