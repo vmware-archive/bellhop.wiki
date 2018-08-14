@@ -423,9 +423,48 @@ Right now backend handles following requests
    ix. src/app/config -   includes tooltips and other stuff that is referred by UI . 
  
 ##   MultiVdu Template Generation 
+
 ### 1.  MultiVdu Openstack –Cloudify 
 
 MultiVdu blueprint could be generated for Openstack-Cloudify combination with VNF-Onboarding tool.
-The VNF-Onboarding tool allow user to enter the input parameters as suggested in section 3 – ‘Listed below are the usage details regarding each page.’
-Additionally user is allowed to create the new network by selecting the ‘Create New’ checkbox. User has to enter the name of the new network to be created and enter the ‘Subnet cidr’ . 
-e.g. The ‘Subnet cidr’ should be in the format as 10.20.0.1/24
+VNF-Onboarding tool has 8 pages. Below is the description about each page for MultiVdu Openstack-Cloudify.
+
+ a. VNF definitions:
+   User should select VIM Type as 'Openstack' and Orchestrator Type as 'Cloudify 3.4' or 'Cloudify 4.0'. 
+    See section 3.C. VNF Definition Page for description of other parameters.
+
+ b. Network Configurations:
+    User can add number of networks, These could be either existing networks or the networks needs to be newly created.
+    User is allowed to create the new network by selecting the ‘Create New’ checkbox. User has to enter the name of the 
+    new network to be created and enter the ‘Subnet cidr’. e.g. The ‘Subnet cidr’ should be in the format as 10.20.0.1/24
+    See section 3.D. Network Configurations Page for additonal description of each parameters
+
+ c. VNF Configurations: 
+    See section E. VNF Configurations Page.
+    User can add/select hardware information like image id , flavor id for each VM. 
+    User is allowed Customize the flavor for individual VMs by selecting 'Custom' in Flavor drop down. When the Flavor is 
+    selected as 'Custom' user can enter additional parameters like flavor name, cpu, ram, disk. A separate Custom Flavor 
+    file would be generated in the package with this additional information.
+
+ d. NIC Definition:
+    See section 3.F. NICs Definition.  
+    For Openstack Cloudify supported vNIC types are 
+    i) normal
+    ii) direct
+    iii) macvtap
+
+e. EPA Configurations:
+   If the user select Custom Flavor for any VM/VMs these page appears. If none of the VM has Custom Flavor then 
+   this page is skipped. User can select the EPA parameters for each VM as described in section 3.G EPA Parameters Page  
+
+f. Scripts:
+   See 3.H. Upload Scripts Page. 
+   The Scripts could be uploaded for each individual VM in the MultiVdu template.
+
+g. Summary:
+  See section 3.I. Summary Page In MultiVdu template the summary is arranged as 
+   i) VNF Configuration Parameters for all VMs
+   ii) Individual parameters for each VM
+
+h. Generate:
+  See section 3.J. Generate Page
