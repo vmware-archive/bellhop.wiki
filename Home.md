@@ -446,7 +446,7 @@ VNF-Onboarding tool has 8 pages. Below is the description about each page for Mu
     selected as 'Custom' user can enter additional parameters like flavor name, cpu, ram, disk. A separate Custom Flavor 
     file would be generated in the package with this additional information.
 
-** d. NIC Definition:**
+** d.  NIC Definition:**
     See section 3.F. NICs Definition.  
     For Openstack Cloudify supported vNIC types are 
     i) normal
