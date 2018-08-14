@@ -299,7 +299,7 @@ Details of NIC Type supported.
 |-------|--------------------|-----------------------|-----------------------------------------------------------------------------------------------|
 | 1     | OpenStack     |  Heat             | Normal                                            |
 | 2     | OpenStack | Cloudify | Normal, Direct, Macvtap |
-| 3     | Openstack     | OSM | VIRTIO, SR-IOV, E1000, PCI-PASSTHROUGH |
+| 3     | Openstack     | OSM / Tosca | VIRTIO, SR-IOV, E1000, PCI-PASSTHROUGH |
 
 
 ### G. EPA Parameters Page
