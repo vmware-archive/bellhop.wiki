@@ -242,9 +242,13 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
 | 1      | Management Network      |    Text     | Name of the Management Network for VNF  |
-| 2      |  Create New             |    CheckBox | Checkbox indicates new network to be created in VIM. Leaving this unchecked means network exists in VIM  |
-| 3      | Management Network Type |  Selection  | This is a selection box. ELAN or ELINE  |
-| 4      | Additional Networks      |  Text       | No of additional networks this VNF will be using.  |
+| 2      | Management Network Type |  Selection  | This is a selection box. ELAN or ELINE  |
+| 3      | Additional Networks      |  Text       | No of additional networks this VNF will be using.  |
+| 4      | Network Interface Name    |  Text       | Name of the network interface   |
+| 5      |  Create New               |  Checkbox   | Checking this box means new network will be created in target  |
+| 6      |   Network Type            |  Selection  | Type could be EXTERNAL or INTERNAL |
+| 7      |  Ethernet Connectivity    |  Selection  | This could be ELAN or ELINE  |
+
 
 2.  OpenStack + Heat
     
