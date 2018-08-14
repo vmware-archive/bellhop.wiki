@@ -439,29 +439,29 @@ VNF-Onboarding tool has 8 pages. Below is the description about each page for Mu
     new network to be created and enter the ‘Subnet cidr’. e.g. The ‘Subnet cidr’ should be in the format as 10.20.0.1/24
     See section 3.D. Network Configurations Page for additonal description of each parameters
 
-** c. VNF Configurations:** 
+ c. VNF Configurations: 
     See section E. VNF Configurations Page.
     User can add/select hardware information like image id , flavor id for each VM. 
     User is allowed Customize the flavor for individual VMs by selecting 'Custom' in Flavor drop down. When the Flavor is 
     selected as 'Custom' user can enter additional parameters like flavor name, cpu, ram, disk. A separate Custom Flavor 
     file would be generated in the package with this additional information.
 
-** d. NIC Definition:**
+ d. NIC Definition:
     See section 3.F. NICs Definition.  
     For Openstack Cloudify supported vNIC types are 
     i) normal
     ii) direct
     iii) macvtap
 
-**e. EPA Configurations:**
+e. EPA Configurations:
    If the user select Custom Flavor for any VM/VMs these page appears. If none of the VM has Custom Flavor then 
    this page is skipped. User can select the EPA parameters for each VM as described in section 3.G EPA Parameters Page  
 
-**f. Scripts:**
+f. Scripts:
    See 3.H. Upload Scripts Page. 
    The Scripts could be uploaded for each individual VM in the MultiVdu template.
 
-**g. Summary:**
+g. Summary:
   See section 3.I. Summary Page In MultiVdu template the summary is arranged as 
    i) VNF Configuration Parameters for all VMs
    ii) Individual parameters for each VM
