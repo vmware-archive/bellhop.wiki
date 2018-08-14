@@ -422,8 +422,8 @@ Right now backend handles following requests
 
    ix. src/app/config -   includes tooltips and other stuff that is referred by UI . 
  
-### MultiVdu Template Generation 
-## MultiVdu Openstack –Cloudify 
+##   MultiVdu Template Generation 
+### 1.  MultiVdu Openstack –Cloudify 
 
 MultiVdu blueprint could be generated for Openstack-Cloudify combination with VNF-Onboarding tool.
 The VNF-Onboarding tool allow user to enter the input parameters as suggested in section 3 – ‘Listed below are the usage details regarding each page.’
