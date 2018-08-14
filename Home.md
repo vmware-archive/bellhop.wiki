@@ -237,6 +237,8 @@ This page has six inputs. Inputs on these page are VNF parameters.
 This page has details regarding networks VNF will be utilising. 
 This page varies for each combination of VIM Type and Orchestrator. Details are given below.
 
+1. OpenStack + OSM
+
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
 | 1      | Management Network      |    Text     | Name of the Management Network for VNF  |
@@ -244,7 +246,7 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 3      | Management Network Type |  Selection  | This is a selection box. ELAN or ELINE  |
 | 4      | Additional Networks      |  Text       | No of additional networks this VNF will be using.  |
 
-1.  OpenStack + Heat
+2.  OpenStack + Heat
     
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
@@ -254,7 +256,18 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 4      | Subnet cidr |  Text  | Subnet cidr for the new network  |
 
 
-There would be those many network interaces as there are additional networks. Against each network interface following inputs need to be provided.
+There would be those many network interfaces as there are additional networks. Against each network interface following inputs need to be provided.
+
+3 OpenStack + Tossca
+
+| Sr No  | Input Name              | Input Type  |  Details                                |
+|------- |------------------------ |-------------|-----------------------------------------|
+| 1      | Management Network      |    Text     | Name of the Management Network for VNF  |
+| 2      | Additional Networks      |  Text       | No of additional networks this VNF will be using.  |
+| 3      | Network Interfaces       |  Text       | Name of the Additional Network                     |
+
+There would be those many network interfaces as there are additional networks. Against each network interface following inputs need to be provided.
+
 
 D.2.
 
