@@ -234,7 +234,8 @@ This page has six inputs. Inputs on these page are VNF parameters.
        
 ### D.1. Network Configurations Page
 
-This page has details regarding networks VNF will be utilising
+This page has details regarding networks VNF will be utilising. 
+This page varies for each combination of VIM Type and Orchestrator. Details are given below.
 
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
