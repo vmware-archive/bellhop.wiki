@@ -429,8 +429,8 @@ Right now backend handles following requests
 MultiVdu blueprint could be generated for Openstack-Cloudify combination with VNF-Onboarding tool.
 VNF-Onboarding tool has 8 pages. Below is the description about each page for MultiVdu Openstack-Cloudify.
 
-** a.  VNF definitions:**     
-   User should select VIM Type as 'Openstack' and Orchestrator Type as 'Cloudify 3.4' or 'Cloudify 4.0'. 
+  **a. VNF definitions:**
+    User should select VIM Type as 'Openstack' and Orchestrator Type as 'Cloudify 3.4' or 'Cloudify 4.0'. 
     See section 3.C. VNF Definition Page for description of other parameters.
 
  **b. Network Configurations:**
