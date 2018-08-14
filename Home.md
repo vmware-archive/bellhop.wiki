@@ -289,7 +289,16 @@ This page has following inputs related to Network Interfaces of  VMs in a VNF. T
 |-------|--------------------|-----------------------|-----------------------------------------------------------------------------------------------|
 | 1     | Number of NICs     | DropDown              | No of NIC a VM. Maximum it could be 10.                                             |
 | 2     | Network Name | Selection | Network to which NIC is connected. Dropdown will list networks entered on page 2 |
-| 3     | NIC Type     | Selection | Type of this NIC |
+| 3     | NIC Type     | Selection | Type of this NIC. Details are given below |
+
+Details of NIC Type supported. 
+
+| Sr No | VIM Type            | Orchestrator         | NIC Type                                                                                      |
+|-------|--------------------|-----------------------|-----------------------------------------------------------------------------------------------|
+| 1     | OpenStack     |  Heat             | Normal                                            |
+| 2     | OpenStack | Cloudify | Normal, Direct, Macvtap |
+| 3     | Openstack     | OSM | VIRTIO, SR-IOV, E1000, PCI-PASSTHROUGH |
+
 
 ### G. EPA Parameters Page
 
