@@ -243,6 +243,16 @@ This page has details regarding networks VNF will be utilising
 | 3      | Management Network Type |  Selection  | This is a selection box. ELAN or ELINE  |
 | 4      | Additional Networks      |  Text       | No of additional networks this VNF will be using.  |
 
+1.  OpenStack + Heat
+    
+| Sr No  | Input Name              | Input Type  |  Details                                |
+|------- |------------------------ |-------------|-----------------------------------------|
+| 1      | Additional Networks      |  Text       | No of additional networks this VNF will be using.  |
+| 2      | Network Interfaces       |  Text       | Name of the Additional Network                     |
+| 3      |  Create New             |    CheckBox | Checkbox indicates new network to be created in VIM. Leaving this unchecked means network exists in VIM  |
+| 4      | Subnet cidr |  Text  | Subnet cidr for the new network  |
+
+
 There would be those many network interaces as there are additional networks. Against each network interface following inputs need to be provided.
 
 D.2.
