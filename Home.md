@@ -249,7 +249,7 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 6      |   Network Type            |  Selection  | Type could be EXTERNAL or INTERNAL |
 | 7      |  Ethernet Connectivity    |  Selection  | This could be ELAN or ELINE  |
 
-2. ( VCloud Director / OpenStack ) + Tossca
+2. ( VCloud Director / OpenStack ) + Tosca
 
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
@@ -297,7 +297,7 @@ Details of NIC Type supported.
 
 | Sr No | VIM Type            | Orchestrator         | NIC Type                                                                                      |
 |-------|--------------------|-----------------------|-----------------------------------------------------------------------------------------------|
-| 1     | OpenStack     |  Heat             | Normal                                            |
+| 1     | OpenStack(vio - 4.1)     |  Heat             | Normal,direct,direct-physical,macvtap (not supported by vio)                                            |
 | 2     | OpenStack | Cloudify | Normal, Direct, Macvtap |
 | 3     | Openstack     | OSM / Tosca | VIRTIO, SR-IOV, E1000, PCI-PASSTHROUGH |
 | 4     |   VCloud Director   | OSM / Tosca |  E1000 |
