@@ -333,6 +333,7 @@ This page has following inputs related to scripts for   VMs in a VNF. There woul
 | 2     | Configure Script | Text & File Input | This is the VNF Configuration script                                |
 | 3     | Delete Script    | Text & File Input | This is the VNF Deletion Script                                     |
 
+Note: After choosing a file to upload , user should manullay type-in or copy+paste name of the file in the text box. This is a workaround for existing Framework limitiation. 
 ### I. Summary Page
 
 This page summarizes all the inputs that user has provided. Here user can check and if needed can go back and alter
