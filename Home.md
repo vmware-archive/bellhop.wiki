@@ -267,6 +267,17 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 3      |  Create New             |    CheckBox | Checkbox indicates new network to be created in VIM. Leaving this unchecked means network exists in VIM  |
 | 4      | Subnet cidr |  Text  | Subnet cidr for the new network  |
 
+4. Openstack + (Riftware)
+| Sr No  | Input Name              | Input Type  |  Details                                |
+|------- |------------------------ |-------------|-----------------------------------------|
+| 1      | Management Network      |    Text     | Name of the Management Network for VNF  |
+| 2      | Management Network Type |  Selection  | This is a selection box. ELAN or ELINE  |
+| 3      | Additional Networks     |  Text       | No of additional networks this VNF will be using.  |
+| 4      | Network Interface Name  |  Text       | Name of the network interface   |
+| 5      | Create New              |  Checkbox   | Checking this box means new network will be created in target  |
+| 6      | Network Type            |  Selection  | Type could be EXTERNAL or INTERNAL |
+| 7      | Ethernet Connectivity   |  Selection  | This could be ELAN or ELINE  |
+
 
 ### E. VNF Configurations Page
 
@@ -300,9 +311,10 @@ Details of NIC Type supported.
 | 1     | OpenStack(vio - 4.1)     |  Heat             | Normal,direct,direct-physical,macvtap (not supported by vio)                                            |
 | 2     | OpenStack | Cloudify | Normal, Direct, Macvtap |
 | 3     | Openstack     | OSM / Tosca | VIRTIO, SR-IOV, E1000, PCI-PASSTHROUGH |
-| 4     |   VCloud Director   | OSM / Tosca |  E1000 |
-| 5    |   VCloud Director   | Cloudify |  Default |
-| 5    |   VCloud Director   | Ovf |  Vmxnet3 |
+| 4     | Openstack  | Riftware | VIRTIO,VMXNET3,SR-IOV,PCI-PASSTHROUGH,E1000,RTP8139,PCNET,OM-MGMT |
+| 5     |   VCloud Director   | OSM / Tosca |  E1000 |
+| 6    |   VCloud Director   | Cloudify |  Default |
+| 7    |   VCloud Director   | Ovf |  Vmxnet3 |
 
 
 ### G. EPA Parameters Page
@@ -329,7 +341,7 @@ This page has following inputs related to scripts for   VMs in a VNF. There woul
 
 | Sr No | Input Name       | Input Type        | Details                                                             |
 |-------|------------------|-------------------|---------------------------------------------------------------------|
-| 1     | Create Script    | Text & File Input | This is a VNF create script. For OSM , this is the only script to be uploaded. |
+| 1     | Create Script    | Text & File Input | This is a VNF create script. For OSM ,Riftware and Heat orchestrator this is the only script to be uploaded. |
 | 2     | Configure Script | Text & File Input | This is the VNF Configuration script                                |
 | 3     | Delete Script    | Text & File Input | This is the VNF Deletion Script                                     |
 
