@@ -308,7 +308,7 @@ as number of VMs within a VNF. Expanding each window would present following VM 
 | 13    | VMDK File Name    | Text Input   | Enter VMDK file name with .vmdk extension for 'Ovf' package. | 
 | 14    | Select Bus Type   | Drop Down    | Select Bus Type for Ovf' Package. | 
 | 15    | Select Bus number | Drop Down    | Select Bus number for selected Bus type. | 
-| 16    | Select Unit number| Drop Down    | Select Unit number for selected bustype and Bus number combination. | 
+| 16    | Select Unit number| Drop Down    | Select Unit number for selected Bus type and Bus number combination. | 
 
 ### F. NICs Definition
 
