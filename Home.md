@@ -228,9 +228,9 @@ This page has six inputs. Inputs on these page are VNF parameters.
 | 1     | VIM Type          | Radio Button | Mandatory :VIM environment for which Blueprint will be generated. Default is vCloud Director |
 | 2     | Orchestrator Type | Drop Down    | Mandatory :Orchestrator for the blueprint. For Ovf package, choose it as 'Ovf'                                           |
 | 3     | VNF Type          | Drop Down    | Mandatory:Function of VNF                                                           |
-| 4     | VNF Name          | Text Input   | VNF name should must be one word with no space or special characters. For Ovf, enter VApp name                                                                |
+| 4     | VNF Name          | Text Input   | VNF name should must be one word with no space or special characters. For Ovf, enter VApp name here.                                                               |
 | 5     | VNF Description   | Text input   | Description of the VNF                                                              |
-| 6     | Number Of VMs     | Text Input   | Number of VMs within a VNF                               |
+| 6     | Number Of VMs     | Text Input   | Number of VMs within a VNF.                               |
        
 ### D.1. Network Configurations Page
 
@@ -279,6 +279,18 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 6      | Network Type            |  Selection  | Type could be EXTERNAL or INTERNAL |
 | 7      | Ethernet Connectivity   |  Selection  | This could be ELAN or ELINE  |
 
+4. VCloud Director + (Ovf)
+
+| Sr No  | Input Name              | Input Type  |  Details                                |
+|------- |------------------------ |-------------|-----------------------------------------|
+| 1      | Additional Networks     |    Text     | No of additional networks this VApp will be have  |
+| 2      | Network Interfaces      |  Selection  | Name of the network interface  |
+| 3      | Network Type            |  Selection  | Type could be 'Direct', 'Routed', 'Isolated'.  |
+| 4      | Parent network          |  Text       | Name of parent network for 'Routed' network type.   |
+| 5      | Edge Gateway            |  Text       | Edge Gateway ip address of parent network, if network type is 'Routed' or Edge Gateway ip address for 'Isolated' network.  |
+| 6      | Netmask                 |  Text       | Netmask ip address of parent network, if network type is 'Routed' or Netmask ip address for 'Isolated' network. |
+| 7      | Start Static IP         |  Text       | Start ip range address of parent network, if network type is 'Routed' or Start ip range address for 'Isolated' network. |
+| 7      | End   Static IP         |  Text       | End ip range address of parent network, if network type is 'Routed' or End ip range address for 'Isolated' network. |
 
 ### E. VNF Configurations Page
 
