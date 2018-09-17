@@ -226,9 +226,9 @@ This page has six inputs. Inputs on these page are VNF parameters.
 | Sr No | Input Name        | Input Type   | Details                                                                             |
 |-------|-------------------|--------------|-------------------------------------------------------------------------------------|
 | 1     | VIM Type          | Radio Button | Mandatory :VIM environment for which Blueprint will be generated. Default is vCloud Director |
-| 2     | Orchestrator Type | Drop Down    | Mandatory :Orchestrator for the blueprint                                           |
+| 2     | Orchestrator Type | Drop Down    | Mandatory :Orchestrator for the blueprint. For Ovf package, choose it as 'Ovf'                                           |
 | 3     | VNF Type          | Drop Down    | Mandatory:Function of VNF                                                           |
-| 4     | VNF Name          | Text Input   | VNF name should must be one word with no space or special characters.                                                                |
+| 4     | VNF Name          | Text Input   | VNF name should must be one word with no space or special characters. For Ovf, enter VApp name                                                                |
 | 5     | VNF Description   | Text input   | Description of the VNF                                                              |
 | 6     | Number Of VMs     | Text Input   | Number of VMs within a VNF                               |
        
