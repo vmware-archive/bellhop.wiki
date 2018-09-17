@@ -302,8 +302,13 @@ as number of VMs within a VNF. Expanding each window would present following VM 
 | 6     | Image             | Text         | Mandatory: Valid Image that exists in the target |
 | 7     | Flavor            | Drop Down    | Mandatory: Applicable only for Openstack         | 
 | 8     | Flavor Name       | Text Input   | Name for the custom flavor                       |  
-| 9     | vCPU              | Slider       | No of CPUs for VNF VM                            |                            | 10    | RAM               | Drop Down    | RAM for VNF                                     |    
+| 9     | vCPU              | Spin Button  | No of CPUs for VNF VM                            |                            | 10    | RAM               | Drop Down    | RAM for VNF                                     |    
 | 11    | Disk              | Text Input   | Disk Storage for VNF. Default is 10                | 
+| 12    | Number of Disk(s) | Spin Button  | Number of Disks per VM. Currently multiple disks are supported only in Ovf. Other Orchestrators have only single disk support. |
+| 13    | VMDK File Name    | Text Input   | Enter VMDK file name with .vmdk extension for 'Ovf' package. | 
+| 14    | Select Bus Type   | Drop Down    | Select Bus Type for Ovf' Package. | 
+| 15    | Select Bus number | Drop Down    | Select Bus number for selected Bus type. | 
+| 16    | Select Unit number| Drop Down    | Select Unit number for selected bustype and Bus number combination. | 
 
 ### F. NICs Definition
 
@@ -327,7 +332,7 @@ Details of NIC Type supported.
 | 4     | Openstack  | Riftware | VIRTIO,VMXNET3,SR-IOV,PCI-PASSTHROUGH,E1000,RTP8139,PCNET,OM-MGMT |
 | 5     |   VCloud Director   | OSM / Tosca |  E1000 |
 | 6    |   VCloud Director   | Cloudify |  Default |
-| 7    |   VCloud Director   | Ovf |  Vmxnet3 |
+| 7    |   VCloud Director   | Ovf |  'Vmxnet3', 'E1000', 'VIRTIO','PCI-PASSTHROUGH','SR-IOV' |
 
 
 ### G. EPA Parameters Page
@@ -344,6 +349,15 @@ This page has following inputs related to EPA Parameters of  VMs in a VNF. There
 
 Note: EPA settings for Cloudify are disabled. Reason being that Cloudify blueprint schema doesn't have any placeholder for EPA parameters. For vCD, vCloud plugin of Cloudify  needs to be updated to support EPA Parameters. For OpenStack the EPA parameters are supposed to be part of the Flavor as Extra-Specs. So user will take care of this while creating the Flavor. 
 
+4. VCD + (Ovf)
+
+| Sr No | Input Name          | Input Type   | Details                                       |
+|-------|---------------------|--------------|-----------------------------------------------|
+| 1     | Memory Reservation  | Text Input   | Enter the value in MB. For SRIOV it takes 100% memory value.|
+| 2     | latency sensitivity | Select input | Supports values 'Low' 'Normal', 'Medium' 'High' |
+| 3     | Numa Aware          | Radio Button | Check this button to set Numa Aware Attribute |
+| 4     | No of Numa Nodes    | Select input | Select no of numa nodes                       |
+| 5     | Huge Pages          | Radio Button | Check this button to set Huge Page Attribute  |
 
 
 
