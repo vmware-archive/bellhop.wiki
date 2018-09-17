@@ -279,8 +279,7 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 6      | Network Type            |  Selection  | Type could be EXTERNAL or INTERNAL |
 | 7      | Ethernet Connectivity   |  Selection  | This could be ELAN or ELINE  |
 
-4. VCloud Director + (Ovf)
-
+EPA parameters for VCloud Director + (Ovf)
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
 | 1      | Additional Networks     |    Text     | No of additional networks this VApp will be have  |
