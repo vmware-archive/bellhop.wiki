@@ -268,6 +268,7 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 4      | Subnet cidr |  Text  | Subnet cidr for the new network  |
 
 4. Openstack + (Riftware)
+
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
 | 1      | Management Network      |    Text     | Name of the Management Network for VNF  |
