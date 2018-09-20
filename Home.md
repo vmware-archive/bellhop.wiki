@@ -165,7 +165,8 @@ e.g.
 Pre-requisites:
 1.	To use the gitupload functionality ensure both mwc-nfv-hackathon/backend/git_config.sh and mwc-nfv-hackathon/backend/git_upload.sh files have executable permissions.
 2.	Ensure the unzip is installed on the system
-3.      Ensure the tool is running from a path do not have spaces in any of the directory name in that path
+3.	Ensure the tool running on path does have any spaces in any of the directory names on that path.
+
 4.	Configure the git as below:
 
         $ git config --global user.name "<user name>"
