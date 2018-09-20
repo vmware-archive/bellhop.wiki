@@ -165,12 +165,13 @@ e.g.
 Pre-requisites:
 1.	To use the gitupload functionality ensure both mwc-nfv-hackathon/backend/git_config.sh and mwc-nfv-hackathon/backend/git_upload.sh files have executable permissions.
 2.	Ensure the unzip is installed on the system
-3.	Configure the git as below:
+3.      Ensure the tool is running from a path do not have spaces in any of the directory name in that path
+4.	Configure the git as below:
 
-        $ git config --global user.name "amolbjadhav"
+        $ git config --global user.name "<user name>"
 
-        $ git config --global user.email amolj@vmware.com
-
+        $ git config --global user.email <user email id>
+      
 
 Update the config file - mwc-nfv-hackathon/backend/git_config.sh: 
 1.	USER_NAME=user name to push the packages in git
