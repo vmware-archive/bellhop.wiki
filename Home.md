@@ -220,6 +220,17 @@ e.g.  {
 | 3     | password         | Text | Text Input            |
 | 4     | confirm password | Text | Should be same as 3   |
 
+### C. Forget Password Page
+On this page user needs to provide only one of the following inputs.
+
+| Sr No | Input            | Type | Details               |
+|-------|------------------|------|-----------------------|
+| 1     | username         | Text | This has to be unique |
+| 2     | emailaddress     | Text | This has to be unique |
+
+#Note: Generated password will be mailed to the user. So having having a correctly configured SMTP server 
+and email functionality working is imporatant for 'Forget Password' feature.
+
 
 ### C. VNF Definition Page
 
