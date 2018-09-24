@@ -232,7 +232,7 @@ On this page user needs to provide only one of the following inputs.
 and email functionality working is imporatant for 'Forget Password' feature.
 
 
-### C. VNF Definition Page
+### D. VNF Definition Page
 
 This page has six inputs. Inputs on these page are VNF parameters.
 
@@ -245,7 +245,7 @@ This page has six inputs. Inputs on these page are VNF parameters.
 | 5     | VNF Description   | Text input   | Description of the VNF                                                              |
 | 6     | Number Of VMs     | Text Input   | Number of VMs within a VNF.                               |
        
-### D.1. Network Configurations Page
+### E. Network Configurations Page
 
 This page has details regarding networks VNF will be utilising. 
 This page varies for each combination of VIM Type and Orchestrator. Details are given below.
@@ -292,7 +292,7 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 6      | Network Type            |  Selection  | Type could be EXTERNAL or INTERNAL |
 | 7      | Ethernet Connectivity   |  Selection  | This could be ELAN or ELINE  |
 
-EPA parameters for VCloud Director + (Ovf)
+5. VCloud Director + (Ovf)
 
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
@@ -305,7 +305,7 @@ EPA parameters for VCloud Director + (Ovf)
 | 7      | Start Static IP         |  Text       | Start ip range address of parent network, if network type is 'Routed' or Start ip range address for 'Isolated' network. |
 | 7      | End   Static IP         |  Text       | End ip range address of parent network, if network type is 'Routed' or End ip range address for 'Isolated' network. |
 
-### E. VNF Configurations Page
+### F. VNF Configurations Page
 
 This page has following inputs related to VMs in a VNF. There would be as many collapsible windows appearing on the page
 as number of VMs within a VNF. Expanding each window would present following VM inputs
@@ -323,7 +323,7 @@ as number of VMs within a VNF. Expanding each window would present following VM 
 | 15    | Select Bus number | Drop Down    | Select Bus number for selected Bus type. | 
 | 16    | Select Unit number| Drop Down    | Select Unit number for selected Bus type and Bus number combination. | 
 
-### F. NICs Definition
+### G. NICs Definition
 
 This page has following inputs related to Network Interfaces of  VMs in a VNF. There would be as many collapsible windows appearing on the page as number of VMs within a VNF. Expanding each window would present following VM inputs
 
@@ -348,7 +348,7 @@ Details of NIC Type supported.
 | 7    |   VCloud Director   | Ovf |  'Vmxnet3', 'E1000', 'VIRTIO','PCI-PASSTHROUGH','SR-IOV' |
 
 
-### G. EPA Parameters Page
+### H. EPA Parameters Page
 
 This page has following inputs related to EPA Parameters of  VMs in a VNF. There would be as many collapsible windows appearing on the page as number of VMs within a VNF. Expanding each window would present following VM inputs
 
@@ -362,7 +362,7 @@ This page has following inputs related to EPA Parameters of  VMs in a VNF. There
 
 Note: EPA settings for Cloudify are disabled. Reason being that Cloudify blueprint schema doesn't have any placeholder for EPA parameters. For vCD, vCloud plugin of Cloudify  needs to be updated to support EPA Parameters. For OpenStack the EPA parameters are supposed to be part of the Flavor as Extra-Specs. So user will take care of this while creating the Flavor. 
 
-4. VCD + (Ovf)
+EPA Parameters for  VCD + (Ovf)
 
 | Sr No | Input Name          | Input Type   | Details                                       |
 |-------|---------------------|--------------|-----------------------------------------------|
@@ -374,7 +374,7 @@ Note: EPA settings for Cloudify are disabled. Reason being that Cloudify bluepri
 
 
 
-### H. Upload Scripts Page
+### I. Upload Scripts Page
 
 This page has following inputs related to scripts for   VMs in a VNF. There would be as many collapsible windows appearing on the page as number of VMs within a VNF. Expanding each window would present following VM inputs
 
@@ -386,12 +386,12 @@ This page has following inputs related to scripts for   VMs in a VNF. There woul
 | 3     | Delete Script    | Text & File Input | This is the VNF Deletion Script                                     |
 
 Note: After choosing a file to upload , user should manullay type-in or copy+paste name of the file in the text box. This is a workaround for existing Framework limitiation. 
-### I. Summary Page
+### J. Summary Page
 
 This page summarizes all the inputs that user has provided. Here user can check and if needed can go back and alter
 if he wants to.
 
-### J. Generate Page
+### K. Generate Page
 
 a.This page has a download button. Pressing this button would generate blueprint package and same will be downloaded locally. 
 b. There is a checkbox for git upload. Checking it will upload blueprint package to Git repository "https://github.com/vanlittle/VNF-Blueprint-Library"
