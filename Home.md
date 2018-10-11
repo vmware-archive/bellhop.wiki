@@ -45,7 +45,7 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 
     $ sudo -u postgres psql postgres
                
-2.Change Password for user "postgres"
+2. Change Password for user "postgres"
 
           postgres=# \password
 
