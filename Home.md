@@ -41,14 +41,18 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 	 
 ## D. Configure Database settings
 
-1.Access a Postgres prompt
+1. Access a Postgres prompt
 
     $ sudo -u postgres psql postgres
                
-2.Change Password for "postgres" user
+2.Change Password for user "postgres"
+
           postgres=# \password
+
           Enter new password:
+
           Enter it again:
+
           postgres=#
                 
 ## E. Update username and password in the “database.ini” file located at ‘mwc-nfv-hackathon/backend/
