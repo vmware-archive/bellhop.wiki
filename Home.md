@@ -125,7 +125,7 @@ e.g.
    Alternative method to deploy the application that is useful for developers
 
 ## A. Start each component separately
-      **Backend**
+      ###Backend###
 	
 	****Run service****
 
@@ -139,7 +139,7 @@ e.g.
             "flavor_id": "8e6069a3-d8c6-4741-8e0d-6373b2ca38cc","scripts": {"create": create.sh}, 
             "vnf_name": "Fortigate", "vnf_description": "Fortigate description", "cpu": ""}}' > out.zip`
 
-      **Frontend **
+      ### Frontend ###
 
 	`cd wizard`
 
@@ -213,8 +213,9 @@ e.g.  {
 ## 3. Listed below are the usage details regarding  each page
 ### A. Login Page
        Enter Username and Password in corresponding inputs and press "Login" Button if 
-       user is already configured.If not press "Sign Up" to add user.
-       There is "Forget Password" using which registered user can generate a new password
+       user is already configured.
+       To Register new user  press "Sign Up". 
+       There is "Forget Password" link using which registered user can generate a new password
        in case he/she has forgotten the password.
 
 ### B. Sign Up Page
