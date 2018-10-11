@@ -131,14 +131,7 @@ e.g.
 
 	  `python backend.py`
 
-	****Test backend call****
-
-	  `curl -X POST http://localhost:5000/generate --header "Content-Type: application/json" -d '{"Kishor": 
-           "blueprints", "params": {"env_type": "OpenStack", "disk_size": "", "nic2_name": "nic2", "image_id": "993b6748-
-            f50f-40c6-86ba-071906865d52", "memory": "", "nic1_name": "nic1", "nic3_name": "nic3", "nic4_name": "nic4", 
-            "flavor_id": "8e6069a3-d8c6-4741-8e0d-6373b2ca38cc","scripts": {"create": create.sh}, 
-            "vnf_name": "Fortigate", "vnf_description": "Fortigate description", "cpu": ""}}' > out.zip`
-
+	
 ### Frontend 
 
 	`cd wizard`
@@ -204,11 +197,12 @@ e.g.  {
 # Tools Usage Instructions
 
 ## 1. Browser Support 
-      a.Tools supports Google Chrome and Firefox browsers and is tested on following versions.
-        Crome Version 63.0.3239.132 (Official Build) (64-bit)
-        Firefox version 58.0.2 (64-bit)
-      b.Connect to tool through browser using 
-        http://<ip add of server where app is running>
+      a. Tools supports Google Chrome and Firefox browsers and is tested on following versions.
+         Crome Version 63.0.3239.132 (Official Build) (64-bit)
+         Firefox version 58.0.2 (64-bit)
+      b. Connect to tool through browser using 
+         http://<ip add of server where app is running>:<port>
+         default port is 3000.
 	
 ## 3. Listed below are the usage details regarding  each page
 ### A. Login Page
