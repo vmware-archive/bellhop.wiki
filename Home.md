@@ -210,6 +210,9 @@ e.g.  {
 ### A. Login Page
        Enter Username and Password in corresponding inputs and press "Login" Button if 
        user is already configured.If not press "Sign Up" to add user.
+       There is "Forget Password" using which registered user can generate a new password
+       in case he/she has forgotten the password.
+
 ### B. Sign Up Page
        This page has four text inputs
 
