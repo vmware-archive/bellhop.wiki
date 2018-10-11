@@ -229,7 +229,9 @@ On this page user needs to provide only one of the following inputs.
 | 2     | emailaddress     | Text | This has to be unique |
 
 #Note: Generated password will be mailed to the user. So having having a correctly configured SMTP server 
-and email functionality working is imporatant for 'Forget Password' feature.
+and email functionality working is important for 'Forget Password' feature.
+In case if send email feature is disabled or email delivery fails, then tool will set the password to default
+i.e. "password@123"
 
 
 ### D. VNF Definition Page
