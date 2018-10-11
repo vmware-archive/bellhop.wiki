@@ -125,7 +125,7 @@ e.g.
    Alternative method to deploy the application that is useful for developers
 
 ## A. Start each component separately
-      ### Backend ###
+      ### Backend 
 	
 	****Run service****
 
@@ -139,7 +139,7 @@ e.g.
             "flavor_id": "8e6069a3-d8c6-4741-8e0d-6373b2ca38cc","scripts": {"create": create.sh}, 
             "vnf_name": "Fortigate", "vnf_description": "Fortigate description", "cpu": ""}}' > out.zip`
 
-      ### Frontend ###
+      ### Frontend 
 
 	`cd wizard`
 
