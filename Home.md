@@ -125,7 +125,7 @@ e.g.
    Alternative method to deploy the application that is useful for developers
 
 ## A. Start each component separately
-      ###Backend###
+      ### Backend ###
 	
 	****Run service****
 
