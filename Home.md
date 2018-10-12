@@ -276,7 +276,7 @@ This page has six inputs. Inputs on these page are VNF parameters.
 This page has details regarding networks VNF will be utilising. 
 This page varies for each combination of VIM Type and Orchestrator. Details are given below.
 
-1. ( VCloud Director / OpenStack ) + OSM
+#### 1. ( VCloud Director / OpenStack ) + OSM
 
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
@@ -288,7 +288,7 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 6      |   Network Type            |  Selection  | Type could be EXTERNAL or INTERNAL |
 | 7      |  Ethernet Connectivity    |  Selection  | This could be ELAN or ELINE  |
 
-2. ( VCloud Director / OpenStack ) + Tosca
+#### 2. ( VCloud Director / OpenStack ) + Tosca
 
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
@@ -297,7 +297,7 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 3      | Network Interfaces       |  Text       | Name of the Additional Network                     |
 
 
-3.  OpenStack + ( Cloudify / Heat )
+#### 3.  OpenStack + ( Cloudify / Heat )
     
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
@@ -306,7 +306,7 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 3      |  Create New             |    CheckBox | Checkbox indicates new network to be created in VIM. Leaving this unchecked means network exists in VIM  |
 | 4      | Subnet cidr |  Text  | Subnet cidr for the new network  |
 
-4. Openstack + (Riftware)
+#### 4. Openstack + (Riftware)
 
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
@@ -318,7 +318,7 @@ This page varies for each combination of VIM Type and Orchestrator. Details are 
 | 6      | Network Type            |  Selection  | Type could be EXTERNAL or INTERNAL |
 | 7      | Ethernet Connectivity   |  Selection  | This could be ELAN or ELINE  |
 
-5. VCloud Director + (Ovf)
+#### 5. VCloud Director + (Ovf)
 
 | Sr No  | Input Name              | Input Type  |  Details                                |
 |------- |------------------------ |-------------|-----------------------------------------|
