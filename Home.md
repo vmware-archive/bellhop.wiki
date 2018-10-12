@@ -495,3 +495,14 @@ Right now backend handles following requests
 
    ix. src/app/config -   includes tooltips and other stuff that is referred by UI . 
  
+# Supported Orchestrators and VIM versions
+  Tool has been tested againt following Orchestrators and VIM combinations
+
+| Sr No | Orchestrator        | VIM               | 
+|-------|---------------------|--------------------|
+| 1     | OSM 3.0             | VIO 4.0, VCD 8.2  |
+| 2     | OSM 4.0             | VIO 5.0, VCD 8.2  |
+| 3     | HEAT (heat_template_version: 2016-10-14)| VIO 4.1|
+| 4     | Cloudify 4.2          | VIO 4.1, VCD 8.2 |
+| 5     | Tosca            |             |
+| 6     | OVF              | VCD 8.2, VCD 9.1
