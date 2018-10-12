@@ -55,7 +55,8 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 
           postgres=#
                 
-## E. Update username and password in the “database.ini” file located at ‘mwc-nfv-hackathon/backend/
+## E. Configuration settings
+   Update usere and password params in the “database.ini” file located at ‘mwc-nfv-hackathon/backend/
          [postgresql]
          host=localhost
          dbname=postgres
@@ -76,7 +77,7 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
          password=
          port=
          
-### Email Section param details
+### E.1 Email Section param details
     1. enableSendEmail - set this param to 'True' to enable send email functionality. set this to 'False' to disable send 
        email functionality.          
     2. mailfrom - Value against this param will be a sender.
@@ -85,7 +86,7 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
     5. port - port no on which email server is running.(typically it is 587)
 
 #### if “user” in [vnf_onboarding] section different than default postgres user then user needs to be created manually.
-     This new user should be granted 'CreateDB' privileges.
+This new user should be granted 'CreateDB' privileges.
 
 ## F. Install Python requirements
     **Install requirements**
