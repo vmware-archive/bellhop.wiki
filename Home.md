@@ -57,6 +57,8 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
                 
 ## E. Configuration settings
    Update usere and password params in the “database.ini” file located at ‘mwc-nfv-hackathon/backend/
+   database.ini file 
+  
          [postgresql]
          host=localhost
          dbname=postgres
