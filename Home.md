@@ -197,9 +197,11 @@ e.g.  {
 # Tools Usage Instructions
 
 ## 1. Browser Support 
-      a. Tools supports Google Chrome and Firefox browsers and is tested on following versions.
-         Crome Version 63.0.3239.132 (Official Build) (64-bit)
-         Firefox version 58.0.2 (64-bit)
+      a. Tools supports Google Chrome , Firefox and safari browsers and is tested on following versions.
+         Crome Version 63.0.3239.132 (Official Build) (64-bit), version 66.0
+         Firefox version 58.0.2 (64-bit),version 62.0
+         Safari 12.0
+
       b. Connect to tool through browser using 
          http://<ip add of server where app is running>:<port>
          default port is 3000.
