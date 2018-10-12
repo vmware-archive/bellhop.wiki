@@ -85,8 +85,9 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
     4. username and password - authentication credentials of smtp server
     5. port - port no on which email server is running.(typically it is 587)
 
-#### if “user” in [vnf_onboarding] section different than default postgres user then user needs to be created manually.
-This new user should be granted 'CreateDB' privileges.
+#### Note: 
+     if “user” in [vnf_onboarding] section different than default postgres user then user needs to be created 
+     manually.This new user should be granted 'CreateDB' privileges.
 
 ## F. Install Python requirements
     **Install requirements**
