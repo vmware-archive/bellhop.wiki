@@ -367,11 +367,13 @@ Details of NIC Type supported.
 |-------|--------------------|-----------------------|-----------------------------------------------------------------------------------------------|
 | 1     | OpenStack(vio - 4.1)     |  Heat             | Normal,direct,direct-physical,macvtap (not supported by vio)                                            |
 | 2     | OpenStack | Cloudify | Normal, Direct, Macvtap |
-| 3     | Openstack     | OSM / Tosca | VIRTIO, SR-IOV, E1000, PCI-PASSTHROUGH |
-| 4     | Openstack  | Riftware | VIRTIO,VMXNET3,SR-IOV,PCI-PASSTHROUGH,E1000,RTP8139,PCNET,OM-MGMT |
-| 5     |   VCloud Director   | OSM / Tosca |  E1000 |
-| 6    |   VCloud Director   | Cloudify |  Default |
-| 7    |   VCloud Director   | Ovf |  'Vmxnet3', 'E1000', 'VIRTIO','PCI-PASSTHROUGH','SR-IOV' |
+| 3     | OpenStack     | OSM  | E1000,VIRTIO,SR-IOV,OM-MGMT,PCI-PASSTHROUGH |
+| 4     | OpenStack     | Tosca | VIRTIO,E1000,SR-IOV, PCI-PASSTHROUGH |
+| 5     | OpenStack  | Riftware | VIRTIO,VMXNET3,SR-IOV,PCI-PASSTHROUGH,E1000,RTP8139,PCNET,OM-MGMT |
+| 6     | vCloud Director   | OSM  |  E1000,VIRTIO,SR-IOV,OM-MGMT,PCI-PASSTHROUGH |
+| 7      | vCloud Director   | Tosca | E1000 |
+| 8    |  vCloud Director   | Cloudify |  Default |
+| 9    |  vCloud Director   | Ovf |  'Vmxnet3', 'E1000', 'VIRTIO','PCI-PASSTHROUGH','SR-IOV' |
 
 
 ### H. EPA Parameters Page
