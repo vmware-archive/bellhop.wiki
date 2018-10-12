@@ -68,8 +68,24 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
          password=
          [Details]
          table=vnf_onboarding_tool_users 
-         **  if “user” in [vnf_onboarding] section different than default postgres user then user needs to **
-	    **be created manually**
+         [Email]
+         enableSendEmail=
+         mailfrom=
+         EmailServer=
+         username=
+         password=
+         port=
+         
+### Email Section param details
+    1. enableSendEmail - set this param to 'True' to enable send email functionality. set this to 'False' to disable send 
+       email functionality.          
+    2. mailfrom - Value against this param will be a sender.
+    3. EmailServer - IP address of the host where SMTP server is setup.
+    4. username and password - authentication credentials of smtp server
+    5. port - port no on which email server is running.(typically it is 587)
+
+#### if “user” in [vnf_onboarding] section different than default postgres user then user needs to be created manually.
+     This new user should be granted 'CreateDB' privileges.
 
 ## F. Install Python requirements
     **Install requirements**
