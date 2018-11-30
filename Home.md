@@ -446,6 +446,7 @@ Backend uses Jinja2 templating to render templates.
 Right now backend handles following requests
   a. Authentication
   b. User Signup
+  c. ForgetPassword
   c. Upload Files
   d. Generate blueprint
 
