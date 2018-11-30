@@ -147,9 +147,10 @@ e.g.
 ## A. Start each component separately
 ### Backend 
 	
-	****Run service****
+	****Run backend service****
+         cd mwc-nfv-hackathon/backend
 
-	  `python backend.py`
+         gunicorn -c python:gunicorn_config wsgi_gunicorn:vnf_onboarding_backend_app
 
 	
 ### Frontend 
