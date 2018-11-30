@@ -462,17 +462,21 @@ Right now backend handles following requests
 
   ii. Logic to process frontend inputs and generate blueprints (mwc-nfv-hackathon/backend/generate_blueprint.py)
 
-  iii. Database interaction for authentication and signup processing ( mwc-nfv-hackathon/backend/database.py)
+  iii. WSGI entry point for gunicorn server (mwc-nfv-hackathon/backend/wsgi_gunicorn.py)
 
-  iv. Module that handles Configuration processing (mwc-nfv-hackathon/backend/config.py)
+  iv. gunicorn configuration file (mwc-nfv-hackathon/backend/gunicorn_config.py)
 
-  v. Configuration File for database (mwc-nfv-hackathon/backend/database.ini)
+  v. Database interaction for authentication and signup processing ( mwc-nfv-hackathon/backend/database.py)
 
-  vi. Shell script that handles git_upload (mwc-nfv-hackathon/backend/git_upload.sh)
+  vi. Module that handles Configuration processing (mwc-nfv-hackathon/backend/config.py)
 
-  vii. Configuration script that sets variables necessary for git upload (mwc-nfv-hackathon/backend/config.sh)
+  vii. Configuration File for database (mwc-nfv-hackathon/backend/database.ini)
 
-  viii. jinja templates to be rendered for blueprint generation (mwc-nfv-hackathon/templates/)
+  viii. Shell script that handles git_upload (mwc-nfv-hackathon/backend/git_upload.sh)
+
+  ix. Configuration script that sets variables necessary for git upload (mwc-nfv-hackathon/backend/config.sh)
+
+  x. jinja templates to be rendered for blueprint generation (mwc-nfv-hackathon/templates/)
 
 
 ### 2. Frontend
