@@ -439,8 +439,8 @@ as HTTP POST request payload.
 Apart from facilitating, blueprint generation Frontend also provides Authentication and User Signup. Backend and Database 
 component also come into play for "Authentication" and "User SignUp" . Frontend runs on port 3000.
 
-**Backend**: This is a Web App writtn in Python Flask which is micro web framework. It handles various routes on which Frontend sends HTTP POST request and takes
-appropriate action.Flask is micro web framework. Inputs in the form of HTTP request are forwarded to buisness logic which processes  
+**Backend**: This comprises of Web App writtn in Python Flask which is micro web framework. It handles various routes on which Frontend sends HTTP POST request and takes
+appropriate action. Gunicorn which is a python WSGI HTTP server is an application server for backend web app. Inputs in the form of HTTP request are forwarded to buisness logic which processes  
 inputs and generates the template. Logic to render template and generate blueprint is part of generate_blueprint.py.
 Backend uses Jinja2 templating to render templates. 
 Right now backend handles following requests
