@@ -516,22 +516,3 @@ Right now backend handles following requests
 | 6     | OVF              | VCD 8.2, VCD 9.1
 
 
-|Orchestrators |           VIMs			|
-|--------------|--------|-------|-------|-------|	
-|	       |VCD 8.2	|VCD 9.1|VIO 4.2|VIO 5.0|	
-|--------------|--------|-------|-------|-------|
-|OSM 4.0       |   √	|   √	|   √	|   √   |
-|OSM 3.0       |   √	|   √	|   √	|   √   |
-|Cloudify 4.5  |   √	|   √	|   √	|   √   |
-|Cloudify 4.4  |   √	|   √	|   √	|   √   |
-|Cloudify 4.3  |   √	|   √	|   √	|   √   |
-|Cloudify 4.2  |   √	|   √	|   √	|   √   |
-|Cloudify 3.4  |   √	|   √	|   √	|   √   |
-|TOSCA 1.1     |   √	|   √	|   √	|   √   |
-|OVF	       |   √	|   √	|   X	|   X   |
-|RIFT.ware 6.1 |   X	|   X	|   √	|   √   |
-|RIFT.ware 5.3 |   X	|   X	|   √	|   √   |
-|HEAT          |   X	|   X	|   √	|   √   |
-
-√ - Orchestrator supports VIM version
-X – Orchestrator does not support VIM version.
