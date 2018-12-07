@@ -516,8 +516,8 @@ Right now backend handles following requests
 | 6     | OVF              | VCD 8.2, VCD 9.1
 
 
-|Orchestrators | VIMs				|
-|--------------|--------------------------------|	
+|Orchestrators |           VIMs			|
+|--------------|--------|-------|-------|-------|	
 |	       |VCD 8.2	|VCD 9.1|VIO 4.2|VIO 5.0|	
 |--------------|--------|-------|-------|-------|
 |OSM 4.0       |   √	|   √	|   √	|   √   |
