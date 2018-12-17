@@ -534,5 +534,4 @@ Right now backend handles following requests
 
 
  √  - Orchestrator version is supported in the VIM version.
-
  X  - Orchestrator version is not supported in the VIM version
