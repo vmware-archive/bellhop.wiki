@@ -533,5 +533,5 @@ Right now backend handles following requests
 | RIFT.ware 5.3 |   X        |   X      |   √      |    √     |
 
 
-√  - Orchestrator version is supported in the VIM version
-X  - Orchestrator version is not supported in the VIM version
+ √  - Orchestrator version is supported in the VIM version
+ X  - Orchestrator version is not supported in the VIM version
