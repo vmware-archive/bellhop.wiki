@@ -531,6 +531,7 @@ Right now backend handles following requests
 | OVF           |   √        |   √      |   X      |    X     |
 | RIFT.ware 6.1 |   X        |   X      |   √      |    √     |
 | RIFT.ware 5.3 |   X        |   X      |   √      |    √     |
+| HEAT          |   X        |   X      |   √      |    √     |
 
 
  *  √ - Orchestrator version is supported in the VIM version.
