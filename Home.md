@@ -520,7 +520,7 @@ Right now backend handles following requests
 # Orchestrator-VIMs Compatibility Matrix
   The tool supports the following Orchestrator-VIMs Compatibility Matrix
 
-| Orchestrator  |               VIMs                          |
+| Orchestrator  |            |   VIMs   |          |          |
 | :---:	        |  :---:     | :---:   	| :---:    |   :---:  |
 |       	|   VCD 8.2  |	VCD 9.1 | VIO 4.2  |  VIO 5.0 |
 | :---:	        |  :---:     | :---:   	| :---:    |   :---:  |
